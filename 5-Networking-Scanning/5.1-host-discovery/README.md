@@ -19,7 +19,7 @@ Host Discovery is a network scanning technique used to identify active devices w
 - Wireshark
 
 ## 4. Practical Implementation
-
+![alt text](image.png)
 ### Step 1: Identify Network Configuration
 
 Kali Linux:

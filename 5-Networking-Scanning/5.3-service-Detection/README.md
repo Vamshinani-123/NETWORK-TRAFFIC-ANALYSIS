@@ -67,7 +67,7 @@ This increases the intensity of service version detection probes.
 | `tcp.port == 22` | SSH communication |
 
 ### Step 7: Analyse Results
-![alt text](image.png)
+![alt text](image-3.png)
 
 Examine:
 

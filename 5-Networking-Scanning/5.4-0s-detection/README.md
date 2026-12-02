@@ -71,7 +71,7 @@ This uses ARP requests to discover local network hosts.
 | `arp.opcode == 2` | ARP Replies |
 
 ### Step 6: Analyse Results
-![alt text](image.png)
+![alt text](image-1.png)
 
 Examine:
 
